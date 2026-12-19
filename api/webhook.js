@@ -1,4 +1,4 @@
-import { verifySig, handleComment, handleDM, api, redis, log, drainQueue } from '../lib/core.js';
+import { CH, verifySig, handleComment, handleDM, api, redis, log, drainQueue } from '../lib/core.js';
 export async function GET(req) {
   const u = new URL(req.url);
   if (u.searchParams.get('hub.mode') === 'subscribe' && u.searchParams.get('hub.verify_token') === process.env.WEBHOOK_VERIFY_TOKEN)
@@ -10,6 +10,7 @@ export async function POST(req) {
   const trusted = verifySig(raw, req.headers.get('x-hub-signature-256'));
   if (!trusted) { await log({ result: 'webhook signature did not match, ignored' }); return new Response('ok'); }
   let body; try { body = JSON.parse(raw); } catch { return new Response('ok'); }
+  if (body.object === 'page') { await CH.run('fb', () => handleFB(body)); return new Response('ok'); }
   for (const e of body.entry || []) {
     for (const ch of e.changes || []) {
       if (ch.field !== 'comments') continue;
@@ -27,4 +28,21 @@ export async function POST(req) {
   }
   await drainQueue();
   return new Response('ok');
+}
+
+async function handleFB(body) {
+  for (const e of body.entry || []) {
+    for (const ch of e.changes || []) {
+      const v = ch.value || {};
+      if (ch.field !== 'feed' || v.item !== 'comment' || v.verb !== 'add') continue;
+      if (v.from?.id === process.env.FB_PAGE_ID) continue;
+      const t = (v.created_time || e.time) * 1000;
+      await handleComment({ id: v.comment_id, text: v.message, username: v.from?.name, from: v.from, permalink: v.post?.permalink_url, time: t });
+    }
+    for (const m of e.messaging || []) {
+      if (!m.message || m.message.is_echo || !m.message.text) continue;
+      if (m.sender.id === process.env.FB_PAGE_ID) continue;
+      await handleDM({ id: m.message.mid, text: m.message.text, payload: m.message.quick_reply?.payload, from: m.sender.id, time: m.timestamp });
+    }
+  }
 }

@@ -381,5 +381,109 @@
     "email_retry_message": [
       "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
+  },
+  {
+    "name": "GENERAL",
+    "keywords": [
+      "STORY",
+      "MINDSET",
+      "RECRUIT",
+      "RECRUITING",
+      "RECRUITMENT",
+      "SOCCER",
+      "FOOTBALL",
+      "PLAYER",
+      "CONFIDENCE",
+      "CONFIDENT",
+      "PATHWAY",
+      "PATH",
+      "PRO",
+      "D1",
+      "COLLEGE",
+      "SCHOLARSHIP",
+      "PLAYBOOK",
+      "GUIDE",
+      "ROADMAP",
+      "PLAN",
+      "GAMEPLAN",
+      "CIRCLE",
+      "COMMUNITY",
+      "JOIN",
+      "COMPOSED",
+      "FOCUS",
+      "PRESSURE",
+      "NERVES",
+      "TRAINING",
+      "HABITS",
+      "DISCIPLINE",
+      "ATHLETE",
+      "SPORTS",
+      "SPORT",
+      "SKOOL",
+      "INFO",
+      "LINK",
+      "INTERESTED",
+      "ME",
+      "YES",
+      "HELP",
+      "SEND",
+      "MORE",
+      "TIPS",
+      "FREE",
+      "GDA",
+      "SUPPORT",
+      "GROWTH",
+      "MENTAL",
+      "TOUGH",
+      "TOUGHNESS",
+      "LEADERSHIP",
+      "CAPTAIN",
+      "TRIALS",
+      "TRYOUTS",
+      "SCOUT",
+      "SCOUTS",
+      "HIGHLIGHTS",
+      "DAD",
+      "MOM",
+      "MUM"
+    ],
+    "match": "exact",
+    "comments": true,
+    "dms": true,
+    "posts": [],
+    "follow_gate": true,
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
+    "button_title": "Join the Circle",
+    "button_url": "https://www.skool.com/gda-parent-circle/about",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
+    "success_replies": [
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
+    ],
+    "fallback_replies": [
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
+    ]
   }
 ]

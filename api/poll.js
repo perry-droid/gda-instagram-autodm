@@ -21,7 +21,9 @@ export async function GET(req) {
         }
         url = j.paging?.next;
       }
-      if (await budgetOk()) {
+    }
+    if (await redis.set('lock:dm', 1, { nx: true, ex: 50 }) && await budgetOk()) {
+      {
         const p = await page();
         const conv = await api(`/${p.id}/conversations?platform=instagram&fields=id,updated_time,messages.limit(5){id,message,from,created_time}&limit=20`, { token: p.token });
         for (const cv of conv.data || []) for (const m of cv.messages?.data || []) {

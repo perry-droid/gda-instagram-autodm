@@ -22,7 +22,7 @@ export async function POST(req) {
     for (const m of e.messaging || []) {
       if (!m.message || m.message.is_echo || !m.message.text) continue;
       const t = m.timestamp > 1e12 ? m.timestamp : m.timestamp * 1000;
-      await handleDM({ id: m.message.mid, text: m.message.text, from: m.sender.id, time: t });
+      await handleDM({ id: m.message.mid, text: m.message.text, payload: m.message.quick_reply?.payload, from: m.sender.id, time: t });
     }
   }
   await drainQueue();

@@ -33,20 +33,38 @@
     "dms": true,
     "posts": [],
     "follow_gate": true,
-    "gate_message": "Hey, I've got the parent stuff ready for you. Quick thing first. Follow @coachperryot, then tap \"I followed\" below and I'll send it straight over.",
-    "not_following_message": "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again.",
-    "message": "You're in. It's all inside the GDA Parent Circle, our free community for parents. That's where I share how to talk to your player after games so it builds them up.",
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
     "button_title": "Join the Circle",
     "button_url": "https://www.skool.com/gda-parent-circle/about",
-    "follow_up": "When you're in, tell me how old your player is and what level they're at. I'll point you to the right place to start.",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
     "success_replies": [
-      "Check your DMs 📩",
-      "Just sent it 🔥",
-      "In your DMs now 👀"
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
     ],
     "fallback_replies": [
-      "@{username} Instagram blocked my DM 🙏 Message me {keyword} and I'll send it.",
-      "@{username} couldn't DM you 📩 Send me {keyword} and it's yours."
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
   },
   {
@@ -60,20 +78,38 @@
     "dms": true,
     "posts": [],
     "follow_gate": true,
-    "gate_message": "Hey, I've got the leader stuff ready for you. Quick thing first. Follow @coachperryot, then tap \"I followed\" below and I'll send it straight over.",
-    "not_following_message": "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again.",
-    "message": "You're in. It's all inside the GDA Parent Circle, our free community for parents. That's where I share leadership, mental toughness and the habits that make players stand out.",
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
     "button_title": "Join the Circle",
     "button_url": "https://www.skool.com/gda-parent-circle/about",
-    "follow_up": "When you're in, tell me how old your player is and what level they're at. I'll point you to the right place to start.",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
     "success_replies": [
-      "Check your DMs 📩",
-      "Just sent it 🔥",
-      "In your DMs now 👀"
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
     ],
     "fallback_replies": [
-      "@{username} Instagram blocked my DM 🙏 Message me {keyword} and I'll send it.",
-      "@{username} couldn't DM you 📩 Send me {keyword} and it's yours."
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
   },
   {
@@ -87,20 +123,38 @@
     "dms": true,
     "posts": [],
     "follow_gate": true,
-    "gate_message": "Hey, I've got the profile stuff ready for you. Quick thing first. Follow @coachperryot, then tap \"I followed\" below and I'll send it straight over.",
-    "not_following_message": "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again.",
-    "message": "You're in. It's all inside the GDA Parent Circle, our free community for parents. That's where I share how to set up an Instagram profile that coaches take seriously.",
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
     "button_title": "Join the Circle",
     "button_url": "https://www.skool.com/gda-parent-circle/about",
-    "follow_up": "When you're in, tell me how old your player is and what level they're at. I'll point you to the right place to start.",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
     "success_replies": [
-      "Check your DMs 📩",
-      "Just sent it 🔥",
-      "In your DMs now 👀"
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
     ],
     "fallback_replies": [
-      "@{username} Instagram blocked my DM 🙏 Message me {keyword} and I'll send it.",
-      "@{username} couldn't DM you 📩 Send me {keyword} and it's yours."
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
   },
   {
@@ -114,20 +168,38 @@
     "dms": true,
     "posts": [],
     "follow_gate": true,
-    "gate_message": "Hey, I've got the coach stuff ready for you. Quick thing first. Follow @coachperryot, then tap \"I followed\" below and I'll send it straight over.",
-    "not_following_message": "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again.",
-    "message": "You're in. It's all inside the GDA Parent Circle, our free community for parents. That's where I share how to get your player coach-ready on X.",
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
     "button_title": "Join the Circle",
     "button_url": "https://www.skool.com/gda-parent-circle/about",
-    "follow_up": "When you're in, tell me how old your player is and what level they're at. I'll point you to the right place to start.",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
     "success_replies": [
-      "Check your DMs 📩",
-      "Just sent it 🔥",
-      "In your DMs now 👀"
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
     ],
     "fallback_replies": [
-      "@{username} Instagram blocked my DM 🙏 Message me {keyword} and I'll send it.",
-      "@{username} couldn't DM you 📩 Send me {keyword} and it's yours."
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
   },
   {
@@ -141,20 +213,38 @@
     "dms": true,
     "posts": [],
     "follow_gate": true,
-    "gate_message": "Hey, I've got the reel stuff ready for you. Quick thing first. Follow @coachperryot, then tap \"I followed\" below and I'll send it straight over.",
-    "not_following_message": "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again.",
-    "message": "You're in. It's all inside the GDA Parent Circle, our free community for parents. That's where I share how to build a highlight reel coaches actually watch.",
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
     "button_title": "Join the Circle",
     "button_url": "https://www.skool.com/gda-parent-circle/about",
-    "follow_up": "When you're in, tell me how old your player is and what level they're at. I'll point you to the right place to start.",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
     "success_replies": [
-      "Check your DMs 📩",
-      "Just sent it 🔥",
-      "In your DMs now 👀"
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
     ],
     "fallback_replies": [
-      "@{username} Instagram blocked my DM 🙏 Message me {keyword} and I'll send it.",
-      "@{username} couldn't DM you 📩 Send me {keyword} and it's yours."
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
   },
   {
@@ -168,20 +258,38 @@
     "dms": true,
     "posts": [],
     "follow_gate": true,
-    "gate_message": "Hey, I've got the post stuff ready for you. Quick thing first. Follow @coachperryot, then tap \"I followed\" below and I'll send it straight over.",
-    "not_following_message": "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again.",
-    "message": "You're in. It's all inside the GDA Parent Circle, our free community for parents. That's where I share what your player should post every week.",
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
     "button_title": "Join the Circle",
     "button_url": "https://www.skool.com/gda-parent-circle/about",
-    "follow_up": "When you're in, tell me how old your player is and what level they're at. I'll point you to the right place to start.",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
     "success_replies": [
-      "Check your DMs 📩",
-      "Just sent it 🔥",
-      "In your DMs now 👀"
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
     ],
     "fallback_replies": [
-      "@{username} Instagram blocked my DM 🙏 Message me {keyword} and I'll send it.",
-      "@{username} couldn't DM you 📩 Send me {keyword} and it's yours."
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
   },
   {
@@ -195,20 +303,38 @@
     "dms": true,
     "posts": [],
     "follow_gate": true,
-    "gate_message": "Hey, I've got the questions stuff ready for you. Quick thing first. Follow @coachperryot, then tap \"I followed\" below and I'll send it straight over.",
-    "not_following_message": "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again.",
-    "message": "You're in. It's all inside the GDA Parent Circle, our free community for parents. That's where I share the questions that get players remembered by coaches.",
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
     "button_title": "Join the Circle",
     "button_url": "https://www.skool.com/gda-parent-circle/about",
-    "follow_up": "When you're in, tell me how old your player is and what level they're at. I'll point you to the right place to start.",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
     "success_replies": [
-      "Check your DMs 📩",
-      "Just sent it 🔥",
-      "In your DMs now 👀"
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
     ],
     "fallback_replies": [
-      "@{username} Instagram blocked my DM 🙏 Message me {keyword} and I'll send it.",
-      "@{username} couldn't DM you 📩 Send me {keyword} and it's yours."
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
   },
   {
@@ -222,20 +348,38 @@
     "dms": true,
     "posts": [],
     "follow_gate": true,
-    "gate_message": "Hey, I've got the offer stuff ready for you. Quick thing first. Follow @coachperryot, then tap \"I followed\" below and I'll send it straight over.",
-    "not_following_message": "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again.",
-    "message": "You're in. It's all inside the GDA Parent Circle, our free community for parents. That's where I share how to handle and negotiate an offer.",
+    "gate_message": [
+      "Thanks for reaching out. I've got this ready for you. Quick step first: follow @coachperryot, then tap \"I followed\" below.",
+      "Happy to send this over. I share it with parents who follow along, so follow @coachperryot, tap \"I followed\", and it's yours."
+    ],
+    "not_following_message": [
+      "I'm not seeing the follow yet. Follow @coachperryot, give it a few seconds, then tap \"I followed\" again."
+    ],
+    "message": [
+      "You're all set. Everything is inside the GDA Parent Circle, our free community for sports parents. Tap below to join.",
+      "Here you go. It all lives inside the GDA Parent Circle, our free community for sports parents. Tap below to join us."
+    ],
     "button_title": "Join the Circle",
     "button_url": "https://www.skool.com/gda-parent-circle/about",
-    "follow_up": "When you're in, tell me how old your player is and what level they're at. I'll point you to the right place to start.",
+    "follow_up": [
+      "Once you're in, tell me your player's age and level, and I'll point you to the best place to start."
+    ],
     "success_replies": [
-      "Check your DMs 📩",
-      "Just sent it 🔥",
-      "In your DMs now 👀"
+      "Sent 📩 check your DMs",
+      "Just sent it over 🙌",
+      "It's in your inbox now ✅",
+      "On its way, check your messages 📩"
     ],
     "fallback_replies": [
-      "@{username} Instagram blocked my DM 🙏 Message me {keyword} and I'll send it.",
-      "@{username} couldn't DM you 📩 Send me {keyword} and it's yours."
+      "@{username} Instagram won't let me message you 🙏 Send me {keyword} and I'll get it to you"
+    ],
+    "ask_email": true,
+    "email_message": [
+      "Thank you for following. What's the best email for you? I'll send you a copy there too so you don't lose it.",
+      "Appreciate the follow. Before I send it, what's the best email to reach you on? That way you always have it."
+    ],
+    "email_retry_message": [
+      "I didn't catch an email there. Could you type it out for me? Something like name@email.com"
     ]
   }
 ]

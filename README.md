@@ -4,3 +4,4 @@ Env vars (Vercel): IG_ACCESS_TOKEN (EAA system user token), IG_APP_SECRET (App s
 Webhook: https://<project>.vercel.app/api/webhook. Backup check: /api/poll?key=CRON_SECRET every minute (cron-job.org). Log: /api/log?key=CRON_SECRET.
 
 Database: Upstash for Redis, connected from Vercel Storage (KV_REST_API_URL / KV_REST_API_TOKEN).
+Go live: set DRY_RUN=false in Vercel and redeploy.

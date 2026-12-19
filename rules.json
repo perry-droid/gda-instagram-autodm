@@ -1,0 +1,8 @@
+[
+  { "name": "Book a call", "keywords": ["CALL"], "match": "exact", "comments": true, "dms": true, "posts": [],
+    "message": "Here is the link to book your Player Strategy Call. Pick a time that works and I will see you there.",
+    "button_title": "Book my call", "button_url": "https://calendly.com/perry-gda/player-strategy-call-live",
+    "follow_up": "Quick one so I can prep. How old is your player and what level are they at right now?",
+    "success_replies": ["Sent, check your DMs", "Just sent it over", "In your DMs now"],
+    "fallback_replies": ["@{username} Instagram blocked my DM. Send me the word {keyword} and I will get it to you.", "@{username} could not DM you. Message me {keyword} and it is yours."] }
+]
